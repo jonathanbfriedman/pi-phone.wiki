@@ -28,3 +28,6 @@ Dial tone:
 
 Since this project is an installation, RPi needs to be safely shutdown with a physical button:
 - [gpiozero shutdown button](https://gpiozero.readthedocs.io/en/stable/recipes.html#shutdown-button)
+
+Black Magic Telephone Ringing Generator
+- Pulls about 180 mA (5V input) when ringing
