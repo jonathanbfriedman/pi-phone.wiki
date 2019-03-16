@@ -14,11 +14,11 @@
   * `GPIO18 (6th from top on right) - Blue`
   * `GND (7th from top on right) - Purple`
 
-## Ringing Control Connections (Input)
+## Ringing Control Connections (Output)
 * `GND (3rd from top on right) - Blue`
 * `GPIO14 (4th from top on right) - Green`
 
-## Hook Detection Connections (Output)
+## Hook Detection Connections (Input)
 * `GPIO4 (4th from top on left) - Yellow`
 * `GND (5th from top on left) -  Orange`
 
